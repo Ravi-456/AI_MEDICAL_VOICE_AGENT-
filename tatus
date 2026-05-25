@@ -1,0 +1,762 @@
+[1mdiff --git a/components/hero-section-demo-1.tsx b/components/hero-section-demo-1.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..3f43565[m
+[1m--- /dev/null[m
+[1m+++ b/components/hero-section-demo-1.tsx[m
+[36m@@ -0,0 +1,118 @@[m
+[32m+[m[32m"use client";[m
+[32m+[m
+[32m+[m
+[32m+[m[32mimport { motion } from "motion/react";[m
+[32m+[m
+[32m+[m[32mexport default function HeroSectionOne() {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <div className="relative mx-auto my-10 flex max-w-7xl flex-col items-center justify-center">[m
+[32m+[m[32m      <Navbar />[m
+[32m+[m[32m      <div className="absolute inset-y-0 left-0 h-full w-px bg-neutral-200/80 dark:bg-neutral-800/80">[m
+[32m+[m[32m        <div className="absolute top-0 h-40 w-px bg-gradient-to-b from-transparent via-blue-500 to-transparent" />[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m      <div className="absolute inset-y-0 right-0 h-full w-px bg-neutral-200/80 dark:bg-neutral-800/80">[m
+[32m+[m[32m        <div className="absolute h-40 w-px bg-gradient-to-b from-transparent via-blue-500 to-transparent" />[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m      <div className="absolute inset-x-0 bottom-0 h-px w-full bg-neutral-200/80 dark:bg-neutral-800/80">[m
+[32m+[m[32m        <div className="absolute mx-auto h-px w-40 bg-gradient-to-r from-transparent via-blue-500 to-transparent" />[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m      <div className="px-4 py-10 md:py-20">[m
+[32m+[m[32m        <h1 className="relative z-10 mx-auto max-w-4xl text-center text-2xl font-bold text-slate-700 md:text-4xl lg:text-7xl dark:text-slate-300">[m
+[32m+[m[32m          {"Launch your website in hours, not days"[m
+[32m+[m[32m            .split(" ")[m
+[32m+[m[32m            .map((word, index) => ([m
+[32m+[m[32m              <motion.span[m
+[32m+[m[32m                key={index}[m
+[32m+[m[32m                initial={{ opacity: 0, filter: "blur(4px)", y: 10 }}[m
+[32m+[m[32m                animate={{ opacity: 1, filter: "blur(0px)", y: 0 }}[m
+[32m+[m[32m                transition={{[m
+[32m+[m[32m                  duration: 0.3,[m
+[32m+[m[32m                  delay: index * 0.1,[m
+[32m+[m[32m                  ease: "easeInOut",[m
+[32m+[m[32m                }}[m
+[32m+[m[32m                className="mr-2 inline-block"[m
+[32m+[m[32m              >[m
+[32m+[m[32m                {word}[m
+[32m+[m[32m              </motion.span>[m
+[32m+[m[32m            ))}[m
+[32m+[m[32m        </h1>[m
+[32m+[m[32m        <motion.p[m
+[32m+[m[32m          initial={{[m
+[32m+[m[32m            opacity: 0,[m
+[32m+[m[32m          }}[m
+[32m+[m[32m          animate={{[m
+[32m+[m[32m            opacity: 1,[m
+[32m+[m[32m          }}[m
+[32m+[m[32m          transition={{[m
+[32m+[m[32m            duration: 0.3,[m
+[32m+[m[32m            delay: 0.8,[m
+[32m+[m[32m          }}[m
+[32m+[m[32m          className="relative z-10 mx-auto max-w-xl py-4 text-center text-lg font-normal text-neutral-600 dark:text-neutral-400"[m
+[32m+[m[32m        >[m
+[32m+[m[32m          With AI, you can launch your website in hours, not days. Try our best[m
+[32m+[m[32m          in class, state of the art, cutting edge AI tools to get your website[m
+[32m+[m[32m          up.[m
+[32m+[m[32m        </motion.p>[m
+[32m+[m[32m        <motion.div[m
+[32m+[m[32m          initial={{[m
+[32m+[m[32m            opacity: 0,[m
+[32m+[m[32m          }}[m
+[32m+[m[32m          animate={{[m
+[32m+[m[32m            opacity: 1,[m
+[32m+[m[32m          }}[m
+[32m+[m[32m          transition={{[m
+[32m+[m[32m            duration: 0.3,[m
+[32m+[m[32m            delay: 1,[m
+[32m+[m[32m          }}[m
+[32m+[m[32m          className="relative z-10 mt-8 flex flex-wrap items-center justify-center gap-4"[m
+[32m+[m[32m        >[m
+[32m+[m[32m          <button className="w-60 transform rounded-lg bg-black px-6 py-2 font-medium text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-gray-800 dark:bg-white dark:text-black dark:hover:bg-gray-200">[m
+[32m+[m[32m            Explore Now[m
+[32m+[m[32m          </button>[m
+[32m+[m[32m          <button className="w-60 transform rounded-lg border border-gray-300 bg-white px-6 py-2 font-medium text-black transition-all duration-300 hover:-translate-y-0.5 hover:bg-gray-100 dark:border-gray-700 dark:bg-black dark:text-white dark:hover:bg-gray-900">[m
+[32m+[m[32m            Contact Support[m
+[32m+[m[32m          </button>[m
+[32m+[m[32m        </motion.div>[m
+[32m+[m[32m        <motion.div[m
+[32m+[m[32m          initial={{[m
+[32m+[m[32m            opacity: 0,[m
+[32m+[m[32m            y: 10,[m
+[32m+[m[32m          }}[m
+[32m+[m[32m          animate={{[m
+[32m+[m[32m            opacity: 1,[m
+[32m+[m[32m            y: 0,[m
+[32m+[m[32m          }}[m
+[32m+[m[32m          transition={{[m
+[32m+[m[32m            duration: 0.3,[m
+[32m+[m[32m            delay: 1.2,[m
+[32m+[m[32m          }}[m
+[32m+[m[32m          className="relative z-10 mt-20 rounded-3xl border border-neutral-200 bg-neutral-100 p-4 shadow-md dark:border-neutral-800 dark:bg-neutral-900"[m
+[32m+[m[32m        >[m
+[32m+[m[32m          <div className="w-full overflow-hidden rounded-xl border border-gray-300 dark:border-gray-700">[m
+[32m+[m[32m            <img[m
+[32m+[m[32m              src="https://assets.aceternity.com/pro/aceternity-landing.webp"[m
+[32m+[m[32m              alt="Landing page preview"[m
+[32m+[m[32m              className="aspect-[16/9] h-auto w-full object-cover"[m
+[32m+[m[32m              height={1000}[m
+[32m+[m[32m              width={1000}[m
+[32m+[m[32m            />[m
+[32m+[m[32m          </div>[m
+[32m+[m[32m        </motion.div>[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m    </div>[m
+[32m+[m[32m  );[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mconst Navbar = () => {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <nav className="flex w-full items-center justify-between border-t border-b border-neutral-200 px-4 py-4 dark:border-neutral-800">[m
+[32m+[m[32m      <div className="flex items-center gap-2">[m
+[32m+[m[32m        <div className="size-7 rounded-full bg-gradient-to-br from-violet-500 to-pink-500" />[m
+[32m+[m[32m        <h1 className="text-base font-bold md:text-2xl">Aceternity UI</h1>[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m      <button className="w-24 transform rounded-lg bg-black px-6 py-2 font-medium text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-gray-800 md:w-32 dark:bg-white dark:text-black dark:hover:bg-gray-200">[m
+[32m+[m[32m        Login[m
+[32m+[m[32m      </button>[m
+[32m+[m[32m    </nav>[m
+[32m+[m[32m  );[m
+[32m+[m[32m};[m
+[1mdiff --git a/components/ui/bento-grid.tsx b/components/ui/bento-grid.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..5e578fc[m
+[1m--- /dev/null[m
+[1m+++ b/components/ui/bento-grid.tsx[m
+[36m@@ -0,0 +1,54 @@[m
+[32m+[m[32mimport { cn } from "/lib/utils";[m
+[32m+[m
+[32m+[m[32mexport const BentoGrid = ({[m
+[32m+[m[32m  className,[m
+[32m+[m[32m  children,[m
+[32m+[m[32m}: {[m
+[32m+[m[32m  className?: string;[m
+[32m+[m[32m  children?: React.ReactNode;[m
+[32m+[m[32m}) => {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <div[m
+[32m+[m[32m      className={cn([m
+[32m+[m[32m        "mx-auto grid max-w-7xl grid-cols-1 gap-4 md:auto-rows-[18rem] md:grid-cols-3",[m
+[32m+[m[32m        className,[m
+[32m+[m[32m      )}[m
+[32m+[m[32m    >[m
+[32m+[m[32m      {children}[m
+[32m+[m[32m    </div>[m
+[32m+[m[32m  );[m
+[32m+[m[32m};[m
+[32m+[m
+[32m+[m[32mexport const BentoGridItem = ({[m
+[32m+[m[32m  className,[m
+[32m+[m[32m  title,[m
+[32m+[m[32m  description,[m
+[32m+[m[32m  header,[m
+[32m+[m[32m  icon,[m
+[32m+[m[32m}: {[m
+[32m+[m[32m  className?: string;[m
+[32m+[m[32m  title?: string | React.ReactNode;[m
+[32m+[m[32m  description?: string | React.ReactNode;[m
+[32m+[m[32m  header?: React.ReactNode;[m
+[32m+[m[32m  icon?: React.ReactNode;[m
+[32m+[m[32m}) => {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <div[m
+[32m+[m[32m      className={cn([m
+[32m+[m[32m        "group/bento shadow-input row-span-1 flex flex-col justify-between space-y-4 rounded-xl border border-neutral-200 bg-white p-4 transition duration-200 hover:shadow-xl dark:border-white/[0.2] dark:bg-black dark:shadow-none",[m
+[32m+[m[32m        className,[m
+[32m+[m[32m      )}[m
+[32m+[m[32m    >[m
+[32m+[m[32m      {header}[m
+[32m+[m[32m      <div className="transition duration-200 group-hover/bento:translate-x-2">[m
+[32m+[m[32m        {icon}[m
+[32m+[m[32m        <div className="mt-2 mb-2 font-sans font-bold text-neutral-600 dark:text-neutral-200">[m
+[32m+[m[32m          {title}[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m        <div className="font-sans text-xs font-normal text-neutral-600 dark:text-neutral-300">[m
+[32m+[m[32m          {description}[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m    </div>[m
+[32m+[m[32m  );[m
+[32m+[m[32m};[m
+[1mdiff --git a/components/ui/button.tsx b/components/ui/button.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..a2df8dc[m
+[1m--- /dev/null[m
+[1m+++ b/components/ui/button.tsx[m
+[36m@@ -0,0 +1,59 @@[m
+[32m+[m[32mimport * as React from "react"[m
+[32m+[m[32mimport { Slot } from "@radix-ui/react-slot"[m
+[32m+[m[32mimport { cva, type VariantProps } from "class-variance-authority"[m
+[32m+[m
+[32m+[m[32mimport { cn } from "@/lib/utils"[m
+[32m+[m
+[32m+[m[32mconst buttonVariants = cva([m
+[32m+[m[32m  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive",[m
+[32m+[m[32m  {[m
+[32m+[m[32m    variants: {[m
+[32m+[m[32m      variant: {[m
+[32m+[m[32m        default:[m
+[32m+[m[32m          "bg-primary text-primary-foreground shadow-xs hover:bg-primary/90",[m
+[32m+[m[32m        destructive:[m
+[32m+[m[32m          "bg-destructive text-white shadow-xs hover:bg-destructive/90 focus-visible:ring-destructive/20 dark:focus-visible:ring-destructive/40 dark:bg-destructive/60",[m
+[32m+[m[32m        outline:[m
+[32m+[m[32m          "border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50",[m
+[32m+[m[32m        secondary:[m
+[32m+[m[32m          "bg-secondary text-secondary-foreground shadow-xs hover:bg-secondary/80",[m
+[32m+[m[32m        ghost:[m
+[32m+[m[32m          "hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50",[m
+[32m+[m[32m        link: "text-primary underline-offset-4 hover:underline",[m
+[32m+[m[32m      },[m
+[32m+[m[32m      size: {[m
+[32m+[m[32m        default: "h-9 px-4 py-2 has-[>svg]:px-3",[m
+[32m+[m[32m        sm: "h-8 rounded-md gap-1.5 px-3 has-[>svg]:px-2.5",[m
+[32m+[m[32m        lg: "h-10 rounded-md px-6 has-[>svg]:px-4",[m
+[32m+[m[32m        icon: "size-9",[m
+[32m+[m[32m      },[m
+[32m+[m[32m    },[m
+[32m+[m[32m    defaultVariants: {[m
+[32m+[m[32m      variant: "default",[m
+[32m+[m[32m      size: "default",[m
+[32m+[m[32m    },[m
+[32m+[m[32m  }[m
+[32m+[m[32m)[m
+[32m+[m
+[32m+[m[32mfunction Button({[m
+[32m+[m[32m  className,[m
+[32m+[m[32m  variant,[m
+[32m+[m[32m  size,[m
+[32m+[m[32m  asChild = false,[m
+[32m+[m[32m  ...props[m
+[32m+[m[32m}: React.ComponentProps<"button"> &[m
+[32m+[m[32m  VariantProps<typeof buttonVariants> & {[m
+[32m+[m[32m    asChild?: boolean[m
+[32m+[m[32m  }) {[m
+[32m+[m[32m  const Comp = asChild ? Slot : "button"[m
+[32m+[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <Comp[m
+[32m+[m[32m      data-slot="button"[m
+[32m+[m[32m      className={cn(buttonVariants({ variant, size, className }))}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mexport { Button, buttonVariants }[m
+[1mdiff --git a/components/ui/dialog.tsx b/components/ui/dialog.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..d9ccec9[m
+[1m--- /dev/null[m
+[1m+++ b/components/ui/dialog.tsx[m
+[36m@@ -0,0 +1,143 @@[m
+[32m+[m[32m"use client"[m
+[32m+[m
+[32m+[m[32mimport * as React from "react"[m
+[32m+[m[32mimport * as DialogPrimitive from "@radix-ui/react-dialog"[m
+[32m+[m[32mimport { XIcon } from "lucide-react"[m
+[32m+[m
+[32m+[m[32mimport { cn } from "@/lib/utils"[m
+[32m+[m
+[32m+[m[32mfunction Dialog({[m
+[32m+[m[32m  ...props[m
+[32m+[m[32m}: React.ComponentProps<typeof DialogPrimitive.Root>) {[m
+[32m+[m[32m  return <DialogPrimitive.Root data-slot="dialog" {...props} />[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction DialogTrigger({[m
+[32m+[m[32m  ...props[m
+[32m+[m[32m}: React.ComponentProps<typeof DialogPrimitive.Trigger>) {[m
+[32m+[m[32m  return <DialogPrimitive.Trigger data-slot="dialog-trigger" {...props} />[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction DialogPortal({[m
+[32m+[m[32m  ...props[m
+[32m+[m[32m}: React.ComponentProps<typeof DialogPrimitive.Portal>) {[m
+[32m+[m[32m  return <DialogPrimitive.Portal data-slot="dialog-portal" {...props} />[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction DialogClose({[m
+[32m+[m[32m  ...props[m
+[32m+[m[32m}: React.ComponentProps<typeof DialogPrimitive.Close>) {[m
+[32m+[m[32m  return <DialogPrimitive.Close data-slot="dialog-close" {...props} />[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction DialogOverlay({[m
+[32m+[m[32m  className,[m
+[32m+[m[32m  ...props[m
+[32m+[m[32m}: React.ComponentProps<typeof DialogPrimitive.Overlay>) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <DialogPrimitive.Overlay[m
+[32m+[m[32m      data-slot="dialog-overlay"[m
+[32m+[m[32m      className={cn([m
+[32m+[m[32m        "data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 fixed inset-0 z-50 bg-black/50",[m
+[32m+[m[32m        className[m
+[32m+[m[32m      )}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction DialogContent({[m
+[32m+[m[32m  className,[m
+[32m+[m[32m  children,[m
+[32m+[m[32m  showCloseButton = true,[m
+[32m+[m[32m  ...props[m
+[32m+[m[32m}: React.ComponentProps<typeof DialogPrimitive.Content> & {[m
+[32m+[m[32m  showCloseButton?: boolean[m
+[32m+[m[32m}) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <DialogPortal data-slot="dialog-portal">[m
+[32m+[m[32m      <DialogOverlay />[m
+[32m+[m[32m      <DialogPrimitive.Content[m
+[32m+[m[32m        data-slot="dialog-content"[m
+[32m+[m[32m        className={cn([m
+[32m+[m[32m          "bg-background data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 fixed top-[50%] left-[50%] z-50 grid w-full max-w-[calc(100%-2rem)] translate-x-[-50%] translate-y-[-50%] gap-4 rounded-lg border p-6 shadow-lg duration-200 sm:max-w-lg",[m
+[32m+[m[32m          className[m
+[32m+[m[32m        )}[m
+[32m+[m[32m        {...props}[m
+[32m+[m[32m      >[m
+[32m+[m[32m        {children}[m
+[32m+[m[32m        {showCloseButton && ([m
+[32m+[m[32m          <DialogPrimitive.Close[m
+[32m+[m[32m            data-slot="dialog-close"[m
+[32m+[m[32m            className="ring-offset-background focus:ring-ring data-[state=open]:bg-accent data-[state=open]:text-muted-foreground absolute top-4 right-4 rounded-xs opacity-70 transition-opacity hover:opacity-100 focus:ring-2 focus:ring-offset-2 focus:outline-hidden disabled:pointer-events-none [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4"[m
+[32m+[m[32m          >[m
+[32m+[m[32m            <XIcon />[m
+[32m+[m[32m            <span className="sr-only">Close</span>[m
+[32m+[m[32m          </DialogPrimitive.Close>[m
+[32m+[m[32m        )}[m
+[32m+[m[32m      </DialogPrimitive.Content>[m
+[32m+[m[32m    </DialogPortal>[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction DialogHeader({ className, ...props }: React.ComponentProps<"div">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <div[m
+[32m+[m[32m      data-slot="dialog-header"[m
+[32m+[m[32m      className={cn("flex flex-col gap-2 text-center sm:text-left", className)}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction DialogFooter({ className, ...props }: React.ComponentProps<"div">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <div[m
+[32m+[m[32m      data-slot="dialog-footer"[m
+[32m+[m[32m      className={cn([m
+[32m+[m[32m        "flex flex-col-reverse gap-2 sm:flex-row sm:justify-end",[m
+[32m+[m[32m        className[m
+[32m+[m[32m      )}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction DialogTitle({[m
+[32m+[m[32m  className,[m
+[32m+[m[32m  ...props[m
+[32m+[m[32m}: React.ComponentProps<typeof DialogPrimitive.Title>) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <DialogPrimitive.Title[m
+[32m+[m[32m      data-slot="dialog-title"[m
+[32m+[m[32m      className={cn("text-lg leading-none font-semibold", className)}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction DialogDescription({[m
+[32m+[m[32m  className,[m
+[32m+[m[32m  ...props[m
+[32m+[m[32m}: React.ComponentProps<typeof DialogPrimitive.Description>) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <DialogPrimitive.Description[m
+[32m+[m[32m      data-slot="dialog-description"[m
+[32m+[m[32m      className={cn("text-muted-foreground text-sm", className)}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mexport {[m
+[32m+[m[32m  Dialog,[m
+[32m+[m[32m  DialogClose,[m
+[32m+[m[32m  DialogContent,[m
+[32m+[m[32m  DialogDescription,[m
+[32m+[m[32m  DialogFooter,[m
+[32m+[m[32m  DialogHeader,[m
+[32m+[m[32m  DialogOverlay,[m
+[32m+[m[32m  DialogPortal,[m
+[32m+[m[32m  DialogTitle,[m
+[32m+[m[32m  DialogTrigger,[m
+[32m+[m[32m}[m
+[1mdiff --git a/components/ui/sonner.tsx b/components/ui/sonner.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..957524e[m
+[1m--- /dev/null[m
+[1m+++ b/components/ui/sonner.tsx[m
+[36m@@ -0,0 +1,25 @@[m
+[32m+[m[32m"use client"[m
+[32m+[m
+[32m+[m[32mimport { useTheme } from "next-themes"[m
+[32m+[m[32mimport { Toaster as Sonner, ToasterProps } from "sonner"[m
+[32m+[m
+[32m+[m[32mconst Toaster = ({ ...props }: ToasterProps) => {[m
+[32m+[m[32m  const { theme = "system" } = useTheme()[m
+[32m+[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <Sonner[m
+[32m+[m[32m      theme={theme as ToasterProps["theme"]}[m
+[32m+[m[32m      className="toaster group"[m
+[32m+[m[32m      style={[m
+[32m+[m[32m        {[m
+[32m+[m[32m          "--normal-bg": "var(--popover)",[m
+[32m+[m[32m          "--normal-text": "var(--popover-foreground)",[m
+[32m+[m[32m          "--normal-border": "var(--border)",[m
+[32m+[m[32m        } as React.CSSProperties[m
+[32m+[m[32m      }[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mexport { Toaster }[m
+[1mdiff --git a/components/ui/table.tsx b/components/ui/table.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..51b74dd[m
+[1m--- /dev/null[m
+[1m+++ b/components/ui/table.tsx[m
+[36m@@ -0,0 +1,116 @@[m
+[32m+[m[32m"use client"[m
+[32m+[m
+[32m+[m[32mimport * as React from "react"[m
+[32m+[m
+[32m+[m[32mimport { cn } from "@/lib/utils"[m
+[32m+[m
+[32m+[m[32mfunction Table({ className, ...props }: React.ComponentProps<"table">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <div[m
+[32m+[m[32m      data-slot="table-container"[m
+[32m+[m[32m      className="relative w-full overflow-x-auto"[m
+[32m+[m[32m    >[m
+[32m+[m[32m      <table[m
+[32m+[m[32m        data-slot="table"[m
+[32m+[m[32m        className={cn("w-full caption-bottom text-sm", className)}[m
+[32m+[m[32m        {...props}[m
+[32m+[m[32m      />[m
+[32m+[m[32m    </div>[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction TableHeader({ className, ...props }: React.ComponentProps<"thead">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <thead[m
+[32m+[m[32m      data-slot="table-header"[m
+[32m+[m[32m      className={cn("[&_tr]:border-b", className)}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction TableBody({ className, ...props }: React.ComponentProps<"tbody">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <tbody[m
+[32m+[m[32m      data-slot="table-body"[m
+[32m+[m[32m      className={cn("[&_tr:last-child]:border-0", className)}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction TableFooter({ className, ...props }: React.ComponentProps<"tfoot">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <tfoot[m
+[32m+[m[32m      data-slot="table-footer"[m
+[32m+[m[32m      className={cn([m
+[32m+[m[32m        "bg-muted/50 border-t font-medium [&>tr]:last:border-b-0",[m
+[32m+[m[32m        className[m
+[32m+[m[32m      )}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction TableRow({ className, ...props }: React.ComponentProps<"tr">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <tr[m
+[32m+[m[32m      data-slot="table-row"[m
+[32m+[m[32m      className={cn([m
+[32m+[m[32m        "hover:bg-muted/50 data-[state=selected]:bg-muted border-b transition-colors",[m
+[32m+[m[32m        className[m
+[32m+[m[32m      )}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction TableHead({ className, ...props }: React.ComponentProps<"th">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <th[m
+[32m+[m[32m      data-slot="table-head"[m
+[32m+[m[32m      className={cn([m
+[32m+[m[32m        "text-foreground h-10 px-2 text-left align-middle font-medium whitespace-nowrap [&:has([role=checkbox])]:pr-0 [&>[role=checkbox]]:translate-y-[2px]",[m
+[32m+[m[32m        className[m
+[32m+[m[32m      )}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction TableCell({ className, ...props }: React.ComponentProps<"td">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <td[m
+[32m+[m[32m      data-slot="table-cell"[m
+[32m+[m[32m      className={cn([m
+[32m+[m[32m        "p-2 align-middle whitespace-nowrap [&:has([role=checkbox])]:pr-0 [&>[role=checkbox]]:translate-y-[2px]",[m
+[32m+[m[32m        className[m
+[32m+[m[32m      )}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mfunction TableCaption({[m
+[32m+[m[32m  className,[m
+[32m+[m[32m  ...props[m
+[32m+[m[32m}: React.ComponentProps<"caption">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <caption[m
+[32m+[m[32m      data-slot="table-caption"[m
+[32m+[m[32m      className={cn("text-muted-foreground mt-4 text-sm", className)}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mexport {[m
+[32m+[m[32m  Table,[m
+[32m+[m[32m  TableHeader,[m
+[32m+[m[32m  TableBody,[m
+[32m+[m[32m  TableFooter,[m
+[32m+[m[32m  TableHead,[m
+[32m+[m[32m  TableRow,[m
+[32m+[m[32m  TableCell,[m
+[32m+[m[32m  TableCaption,[m
+[32m+[m[32m}[m
+[1mdiff --git a/components/ui/textarea.tsx b/components/ui/textarea.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..7f21b5e[m
+[1m--- /dev/null[m
+[1m+++ b/components/ui/textarea.tsx[m
+[36m@@ -0,0 +1,18 @@[m
+[32m+[m[32mimport * as React from "react"[m
+[32m+[m
+[32m+[m[32mimport { cn } from "@/lib/utils"[m
+[32m+[m
+[32m+[m[32mfunction Textarea({ className, ...props }: React.ComponentProps<"textarea">) {[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <textarea[m
+[32m+[m[32m      data-slot="textarea"[m
+[32m+[m[32m      className={cn([m
+[32m+[m[32m        "border-input placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive dark:bg-input/30 flex field-sizing-content min-h-16 w-full rounded-md border bg-transparent px-3 py-2 text-base shadow-xs transition-[color,box-shadow] outline-none focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-50 md:text-sm",[m
+[32m+[m[32m        className[m
+[32m+[m[32m      )}[m
+[32m+[m[32m      {...props}[m
+[32m+[m[32m    />[m
+[32m+[m[32m  )[m
+[32m+[m[32m}[m
+[32m+[m
+[32m+[m[32mexport { Textarea }[m
+[1mdiff --git a/config/OpenAiModel.tsx b/config/OpenAiModel.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..5be6e38[m
+[1m--- /dev/null[m
+[1m+++ b/config/OpenAiModel.tsx[m
+[36m@@ -0,0 +1,6 @@[m
+[32m+[m[32mimport OpenAI from "openai";[m[41m[m
+[32m+[m[41m[m
+[32m+[m[32mexport const openai = new OpenAI({[m[41m[m
+[32m+[m[32m  baseURL: "https://openrouter.ai/api/v1",[m[41m[m
+[32m+[m[32m  apiKey: process.env.OPEN_ROUTER_API_KEY,[m[41m[m
+[32m+[m[32m});[m
+\ No newline at end of file[m
+[1mdiff --git a/config/db.tsx b/config/db.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..c3d8cb0[m
+[1m--- /dev/null[m
+[1m+++ b/config/db.tsx[m
+[36m@@ -0,0 +1,4 @@[m
+[32m+[m[32mimport { neon } from '@neondatabase/serverless';[m[41m[m
+[32m+[m[32mimport { drizzle } from 'drizzle-orm/neon-http';[m[41m[m
+[32m+[m[32mconst sql = neon(process.env.DATABASE_URL!);[m[41m[m
+[32m+[m[32mexport const db = drizzle({ client: sql });[m[41m[m
+[1mdiff --git a/config/schema.tsx b/config/schema.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..d287607[m
+[1m--- /dev/null[m
+[1m+++ b/config/schema.tsx[m
+[36m@@ -0,0 +1,26 @@[m
+[32m+[m[32mimport {[m[41m[m
+[32m+[m[32m  integer,[m[41m[m
+[32m+[m[32m  json,[m[41m[m
+[32m+[m[32m  jsonb,[m[41m[m
+[32m+[m[32m  pgTable,[m[41m[m
+[32m+[m[32m  text,[m[41m[m
+[32m+[m[32m  varchar,[m[41m[m
+[32m+[m[32m} from "drizzle-orm/pg-core";[m[41m[m
+[32m+[m[41m[m
+[32m+[m[32mexport const usersTable = pgTable("users", {[m[41m[m
+[32m+[m[32m  id: integer().primaryKey().generatedAlwaysAsIdentity(),[m[41m[m
+[32m+[m[32m  name: varchar({ length: 255 }).notNull(),[m[41m[m
+[32m+[m[32m  email: varchar({ length: 255 }).notNull().unique(),[m[41m[m
+[32m+[m[32m  credits: integer(),[m[41m[m
+[32m+[m[32m});[m[41m[m
+[32m+[m[41m[m
+[32m+[m[32mexport const sessionChatTable = pgTable("sessionChatTable", {[m[41m[m
+[32m+[m[32m  id: integer().primaryKey().generatedAlwaysAsIdentity(),[m[41m[m
+[32m+[m[32m  sessionId: varchar().notNull(),[m[41m[m
+[32m+[m[32m  notes: text(),[m[41m[m
+[32m+[m[32m  selectedDoctor: json(),[m[41m[m
+[32m+[m[32m  conversation: json(),[m[41m[m
+[32m+[m[32m  report: json(),[m[41m[m
+[32m+[m[32m  createdBy: varchar().references(() => usersTable.email),[m[41m[m
+[32m+[m[32m  createdOn: varchar(),[m[41m[m
+[32m+[m[32m});[m
+\ No newline at end of file[m
+[1mdiff --git a/context/UserDetailContext.tsx b/context/UserDetailContext.tsx[m
+[1mnew file mode 100644[m
+[1mindex 0000000..ac7c934[m
+[1m--- /dev/null[m
+[1m+++ b/context/UserDetailContext.tsx[m
+[36m@@ -0,0 +1,4 @@[m
+[32m+[m[32mimport { UsersDetail } from "@/app/provider";[m[41m[m
+[32m+[m[32mimport { createContext } from "react";[m[41m[m
+[32m+[m[41m[m
+[32m+[m[32mexport const UserDetailContext = createContext<any>(undefined);[m
+\ No newline at end of file[m
+[1mdiff --git a/lib/utils.ts b/lib/utils.ts[m
+[1mnew file mode 100644[m
+[1mindex 0000000..bd0c391[m
+[1m--- /dev/null[m
+[1m+++ b/lib/utils.ts[m
+[36m@@ -0,0 +1,6 @@[m
+[32m+[m[32mimport { clsx, type ClassValue } from "clsx"[m
+[32m+[m[32mimport { twMerge } from "tailwind-merge"[m
+[32m+[m
+[32m+[m[32mexport function cn(...inputs: ClassValue[]) {[m
+[32m+[m[32m  return twMerge(clsx(inputs))[m
+[32m+[m[32m}[m
+[1mdiff --git a/public/BentoPhoto/Gentle-Man.avif b/public/BentoPhoto/Gentle-Man.avif[m
+[1mnew file mode 100644[m
+[1mindex 0000000..8a03aa7[m
+Binary files /dev/null and b/public/BentoPhoto/Gentle-Man.avif differ
+[1mdiff --git a/public/BentoPhoto/Girl.avif b/public/BentoPhoto/Girl.avif[m
+[1mnew file mode 100644[m
+[1mindex 0000000..8676b6e[m
+Binary files /dev/null and b/public/BentoPhoto/Girl.avif differ
+[1mdiff --git a/public/BentoPhoto/Korean-Man.avif b/public/BentoPhoto/Korean-Man.avif[m
+[1mnew file mode 100644[m
+[1mindex 0000000..1f46d83[m
+Binary files /dev/null and b/public/BentoPhoto/Korean-Man.avif differ
+[1mdiff --git a/public/BentoPhoto/Young-Man.avif b/public/BentoPhoto/Young-Man.avif[m
+[1mnew file mode 100644[m
+[1mindex 0000000..f4b12a7[m
+Binary files /dev/null and b/public/BentoPhoto/Young-Man.avif differ
+[1mdiff --git a/public/doctor1.png b/public/doctor1.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..3e9033a[m
+Binary files /dev/null and b/public/doctor1.png differ
+[1mdiff --git a/public/doctor10.png b/public/doctor10.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..ddbdc48[m
+Binary files /dev/null and b/public/doctor10.png differ
+[1mdiff --git a/public/doctor2.png b/public/doctor2.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..7647eab[m
+Binary files /dev/null and b/public/doctor2.png differ
+[1mdiff --git a/public/doctor3.png b/public/doctor3.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..4011d29[m
+Binary files /dev/null and b/public/doctor3.png differ
+[1mdiff --git a/public/doctor4.png b/public/doctor4.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..f630c8c[m
+Binary files /dev/null and b/public/doctor4.png differ
+[1mdiff --git a/public/doctor5.png b/public/doctor5.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..895307f[m
+Binary files /dev/null and b/public/doctor5.png differ
+[1mdiff --git a/public/doctor6.png b/public/doctor6.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..3cbd2fd[m
+Binary files /dev/null and b/public/doctor6.png differ
+[1mdiff --git a/public/doctor7.png b/public/doctor7.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..89eeb96[m
+Binary files /dev/null and b/public/doctor7.png differ
+[1mdiff --git a/public/doctor8.png b/public/doctor8.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..354f64e[m
+Binary files /dev/null and b/public/doctor8.png differ
+[1mdiff --git a/public/doctor9.png b/public/doctor9.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..82d0b82[m
+Binary files /dev/null and b/public/doctor9.png differ
+[1mdiff --git a/public/file.svg b/public/file.svg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..004145c[m
+[1m--- /dev/null[m
+[1m+++ b/public/file.svg[m
+[36m@@ -0,0 +1 @@[m
+[32m+[m[32m<svg fill="none" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M14.5 13.5V5.41a1 1 0 0 0-.3-.7L9.8.29A1 1 0 0 0 9.08 0H1.5v13.5A2.5 2.5 0 0 0 4 16h8a2.5 2.5 0 0 0 2.5-2.5m-1.5 0v-7H8v-5H3v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1M9.5 5V2.12L12.38 5zM5.13 5h-.62v1.25h2.12V5zm-.62 3h7.12v1.25H4.5zm.62 3h-.62v1.25h7.12V11z" clip-rule="evenodd" fill="#666" fill-rule="evenodd"/></svg>[m
+\ No newline at end of file[m
+[1mdiff --git a/public/globe.svg b/public/globe.svg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..567f17b[m
+[1m--- /dev/null[m
+[1m+++ b/public/globe.svg[m
+[36m@@ -0,0 +1 @@[m
+[32m+[m[32m<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><g clip-path="url(#a)"><path fill-rule="evenodd" clip-rule="evenodd" d="M10.27 14.1a6.5 6.5 0 0 0 3.67-3.45q-1.24.21-2.7.34-.31 1.83-.97 3.1M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.48-1.52a7 7 0 0 1-.96 0H7.5a4 4 0 0 1-.84-1.32q-.38-.89-.63-2.08a40 40 0 0 0 3.92 0q-.25 1.2-.63 2.08a4 4 0 0 1-.84 1.31zm2.94-4.76q1.66-.15 2.95-.43a7 7 0 0 0 0-2.58q-1.3-.27-2.95-.43a18 18 0 0 1 0 3.44m-1.27-3.54a17 17 0 0 1 0 3.64 39 39 0 0 1-4.3 0 17 17 0 0 1 0-3.64 39 39 0 0 1 4.3 0m1.1-1.17q1.45.13 2.69.34a6.5 6.5 0 0 0-3.67-3.44q.65 1.26.98 3.1M8.48 1.5l.01.02q.41.37.84 1.31.38.89.63 2.08a40 40 0 0 0-3.92 0q.25-1.2.63-2.08a4 4 0 0 1 .85-1.32 7 7 0 0 1 .96 0m-2.75.4a6.5 6.5 0 0 0-3.67 3.44 29 29 0 0 1 2.7-.34q.31-1.83.97-3.1M4.58 6.28q-1.66.16-2.95.43a7 7 0 0 0 0 2.58q1.3.27 2.95.43a18 18 0 0 1 0-3.44m.17 4.71q-1.45-.12-2.69-.34a6.5 6.5 0 0 0 3.67 3.44q-.65-1.27-.98-3.1" fill="#666"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h16v16H0z"/></clipPath></defs></svg>[m
+\ No newline at end of file[m
+[1mdiff --git a/public/logo.png b/public/logo.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..2cc312b[m
+Binary files /dev/null and b/public/logo.png differ
+[1mdiff --git a/public/medical-assistance-1.png b/public/medical-assistance-1.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..65ba519[m
+Binary files /dev/null and b/public/medical-assistance-1.png differ
+[1mdiff --git a/public/medical-assistance.png b/public/medical-assistance.png[m
+[1mnew file mode 100644[m
+[1mindex 0000000..bcf4ea0[m
+Binary files /dev/null and b/public/medical-assistance.png differ
+[1mdiff --git a/public/next.svg b/public/next.svg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..5174b28[m
+[1m--- /dev/null[m
+[1m+++ b/public/next.svg[m
+[36m@@ -0,0 +1 @@[m
+[32m+[m[32m<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 394 80"><path fill="#000" d="M262 0h68.5v12.7h-27.2v66.6h-13.6V12.7H262V0ZM149 0v12.7H94v20.4h44.3v12.6H94v21h55v12.6H80.5V0h68.7zm34.3 0h-17.8l63.8 79.4h17.9l-32-39.7 32-39.6h-17.9l-23 28.6-23-28.6zm18.3 56.7-9-11-27.1 33.7h17.8l18.3-22.7z"/><path fill="#000" d="M81 79.3 17 0H0v79.3h13.6V17l50.2 62.3H81Zm252.6-.4c-1 0-1.8-.4-2.5-1s-1.1-1.6-1.1-2.6.3-1.8 1-2.5 1.6-1 2.6-1 1.8.3 2.5 1a3.4 3.4 0 0 1 .6 4.3 3.7 3.7 0 0 1-3 1.8zm23.2-33.5h6v23.3c0 2.1-.4 4-1.3 5.5a9.1 9.1 0 0 1-3.8 3.5c-1.6.8-3.5 1.3-5.7 1.3-2 0-3.7-.4-5.3-1s-2.8-1.8-3.7-3.2c-.9-1.3-1.4-3-1.4-5h6c.1.8.3 1.6.7 2.2s1 1.2 1.6 1.5c.7.4 1.5.5 2.4.5 1 0 1.8-.2 2.4-.6a4 4 0 0 0 1.6-1.8c.3-.8.5-1.8.5-3V45.5zm30.9 9.1a4.4 4.4 0 0 0-2-3.3 7.5 7.5 0 0 0-4.3-1.1c-1.3 0-2.4.2-3.3.5-.9.4-1.6 1-2 1.6a3.5 3.5 0 0 0-.3 4c.3.5.7.9 1.3 1.2l1.8 1 2 .5 3.2.8c1.3.3 2.5.7 3.7 1.2a13 13 0 0 1 3.2 1.8 8.1 8.1 0 0 1 3 6.5c0 2-.5 3.7-1.5 5.1a10 10 0 0 1-4.4 3.5c-1.8.8-4.1 1.2-6.8 1.2-2.6 0-4.9-.4-6.8-1.2-2-.8-3.4-2-4.5-3.5a10 10 0 0 1-1.7-5.6h6a5 5 0 0 0 3.5 4.6c1 .4 2.2.6 3.4.6 1.3 0 2.5-.2 3.5-.6 1-.4 1.8-1 2.4-1.7a4 4 0 0 0 .8-2.4c0-.9-.2-1.6-.7-2.2a11 11 0 0 0-2.1-1.4l-3.2-1-3.8-1c-2.8-.7-5-1.7-6.6-3.2a7.2 7.2 0 0 1-2.4-5.7 8 8 0 0 1 1.7-5 10 10 0 0 1 4.3-3.5c2-.8 4-1.2 6.4-1.2 2.3 0 4.4.4 6.2 1.2 1.8.8 3.2 2 4.3 3.4 1 1.4 1.5 3 1.5 5h-5.8z"/></svg>[m
+\ No newline at end of file[m
+[1mdiff --git a/public/vercel.svg b/public/vercel.svg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..7705396[m
+[1m--- /dev/null[m
+[1m+++ b/public/vercel.svg[m
+[36m@@ -0,0 +1 @@[m
+[32m+[m[32m<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1155 1000"><path d="m577.3 0 577.4 1000H0z" fill="#fff"/></svg>[m
+\ No newline at end of file[m
+[1mdiff --git a/public/window.svg b/public/window.svg[m
+[1mnew file mode 100644[m
+[1mindex 0000000..b2b2a44[m
+[1m--- /dev/null[m
+[1m+++ b/public/window.svg[m
+[36m@@ -0,0 +1 @@[m
+[32m+[m[32m<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" clip-rule="evenodd" d="M1.5 2.5h13v10a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1zM0 1h16v11.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 0 12.5zm3.75 4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M7 4.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m1.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5" fill="#666"/></svg>[m
+\ No newline at end of file[m
